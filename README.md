@@ -1,1 +1,1 @@
-# Correnct converter java project
+# Currency converter java project

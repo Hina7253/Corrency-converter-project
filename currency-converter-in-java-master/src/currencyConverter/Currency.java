@@ -44,7 +44,7 @@ public class Currency {
 		this.exchangeValues.put(key, value);
 	}
 	
-	// Set default values for a currency
+	// Set default values for a Currency
 	public void defaultValues() {
 		String currency = this.name;
 		

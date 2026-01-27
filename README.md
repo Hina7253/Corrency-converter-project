@@ -24,3 +24,7 @@ A simple Currency Converter application built using Java. This project allows us
 4. The program calculates and displays the converted amount  
 
 ---
+## ▶️ How to Run
+1. Clone this repository  
+   ```bash
+   git clone <your-repo-link>

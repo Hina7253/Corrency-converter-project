@@ -27,4 +27,4 @@ A simple Currency Converter application built using Java. This project allows us
 ## ▶️ How to Run
 1. Clone this repository  
    ```bash
-   git clone <your-repo-link>
+   git clone <[your-repo-link](https://github.com/Hina7253/Currency-converter-project.git)>

@@ -17,3 +17,10 @@ A simple Currency Converter application built using Java. This project allows us
 - Basic Control Structures (if-else, switch case)
 
 ---
+## 📌 How It Works
+1. User selects the source currency  
+2. User selects the target currency  
+3. User enters the amount  
+4. The program calculates and displays the converted amount  
+
+---

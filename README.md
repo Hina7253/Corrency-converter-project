@@ -11,3 +11,9 @@ A simple Currency Converter application built using Java. This project allows us
 - Easy to customize exchange rates
 
 ---
+## 🛠️ Technologies Used
+- Java
+- Console Input/Output
+- Basic Control Structures (if-else, switch case)
+
+---
